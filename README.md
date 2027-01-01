@@ -30,15 +30,26 @@
 |---|---|
 | ![iPhone Duo](images/iphone-duo.jpg) | ![iPad Pro](images/ipad.jpg) |
 
+## 開始玩之前，要先準備兩樣東西
+
+缺一樣就無法進入遊戲。
+
+1. **遊戲 ROM**：Street Fighter II' Champion Edition（World 920513），檔名 `sf2ce.zip`，不用解壓縮。請使用自己擁有的 ROM，這裡不提供，也請不要來信索取。
+2. **SF2HD v1.0.7**：原作者 Alex Cruz 免費發布的 Windows 版，高解析畫面與新配樂都在裡面。下載 `SF2HD-v1.0.7.zip` 後要先解壓縮，Mac 版只會用到裡面的素材。已經有 v1.0.6 的也可以用。
+   - 作者的 YouTube 頻道：[Sonido Descriptivo](https://www.youtube.com/@sonidodescriptivo4560)
+   - 作者公布的下載位置：[MEGA](https://mega.nz/folder/f0UEkDoD#3kJDFucRik8XZKWH4Uv7lQ)
+
+下載位置如果失效，請到作者頻道的影片說明找最新連結。
+
+這個 Mac 版是依照 v1.0.6 製作的，搭配 v1.0.7 也能玩，但 v1.0.7 新增的 3D 場景、第二回合變化、連段計數和新版血條介面，Mac 版還沒有。
+
 ## 下載與安裝
 
 到 [Releases](../../releases) 下載 `SF2HD-v0.3.0-macOS.dmg`。
 
 1. 把 SF2HD 拖到「應用程式」。
 2. 第一次打開會被 macOS 擋下，因為沒有向 Apple 付費認證。到「系統設定 → 隱私權與安全性」往下找到 SF2HD，按「強制打開」。
-3. 程式會請你選擇自己的 ROM（World 920513）與 SF2HD v1.0.6 的資料夾，選一次就會記住。
-
-**這裡不提供遊戲 ROM，也不提供高解析素材，請不要來信索取。**
+3. 程式會請你選擇 `sf2ce.zip` 與解壓縮後的 `SF2HD` 資料夾（選最外層那個），選一次就會記住。
 
 ## 原始碼
 
@@ -46,7 +57,7 @@
 
 ## 致謝與授權
 
-- SF2HD：Alex Cruz；訓練模式：Ulgrot
+- SF2HD：[Alex Cruz](https://www.youtube.com/@sonidodescriptivo4560)；訓練模式：Ulgrot
 - 模擬核心：修改過的 FinalBurn Neo，授權全文見 [`FBNeo-license.txt`](FBNeo-license.txt)
 - 免費的非官方同人作品，不可販售，也不接受贊助
 - Street Fighter II、角色與標誌屬於 Capcom。本專案與 Capcom、Fightcade、FinalBurn Neo 都沒有關係
