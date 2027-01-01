@@ -1,0 +1,5 @@
+#pragma once
+static const char lightSource[] = R"MSL(@LIGHT_SOURCE@)MSL";
+static const char guileSource[] = R"MSL(@GUILE_SOURCE@)MSL";
+static const char bisonSource[] = R"MSL(@BISON_SOURCE@)MSL";
+static const char particlesSource[] = R"MSL(@PARTICLES_SOURCE@)MSL";

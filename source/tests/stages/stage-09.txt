@@ -1,0 +1,20 @@
+# 場景 9：Ryu vs Ken（S=1140），頭目場景，需搭配 --force-stage 9 使用（見 REPORT-1.md）
+1080 p1.coin down
+1084 p1.coin up
+1100 p2.coin down
+1104 p2.coin up
+1140 p1.start down
+1144 p1.start up
+1200 p2.start down
+1204 p2.start up
+1390 p1.lp down
+1394 p1.lp up
+1410 p2.lp down
+1414 p2.lp up
+# 波動拳
+2090 p1.down down
+2094 p1.right down
+2098 p1.down up
+2099 p1.hp down
+2103 p1.right up
+2103 p1.hp up

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SF2HD: sustituye el DirectX SDK (June 2010) instalado globalmente por el paquete
+     oficial Microsoft.DXSDK.D3DX aislado en toolchain/. No modifica el arbol del fork.
+     Se inyecta con /p:ForceImportAfterCppTargets. -->
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <AdditionalIncludeDirectories>$(SolutionDir)../../src/dep/vc/include/xaudio2;%(AdditionalIncludeDirectories);$(Sf2hdD3dxRoot)\include</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories);$(Sf2hdD3dxRoot)\release\lib\x86</AdditionalLibraryDirectories>
+      <!-- v24n: el proceso de 32 bits llegaba a ~1,46 GB en pelea (arte + capas de luz en la GPU); con el mercado de Chun-Li por capas
+           (+~130 MB) se quedaba sin espacio de direcciones (limite 2 GB). Con LAA, en Windows de 64 bits, dispone de 4 GB. -->
+      <!-- v24p: con la carga por pelea el pico baja a ~1,16 GB: sin LAA (se puede volver a activar aqui si hiciera falta). -->
+      <!-- v25g: activado otra vez como margen de seguridad (el pico ya no lo necesita). Con false, el mismo codigo vuelve al limite de 2 GB. -->
+      <LargeAddressAware>true</LargeAddressAware>
+    </Link>
+  </ItemDefinitionGroup>
+</Project>

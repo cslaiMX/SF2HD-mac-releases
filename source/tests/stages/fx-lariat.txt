@@ -1,0 +1,27 @@
+# Zangief (P1) vs Ken (P2) on Ryu stage: P1 Double Lariat motion trail
+1090 p1.coin down
+1094 p1.coin up
+1110 p2.coin down
+1114 p2.coin up
+1150 p1.start down
+1154 p1.start up
+1210 p2.start down
+1214 p2.start up
+# Move P1 cursor from Ryu (0,0) -> Ken (0,1) -> Chun-Li (1,1) -> Zangief (2,1)
+1350 p1.down down
+1354 p1.down up
+1362 p1.right down
+1366 p1.right up
+1374 p1.right down
+1378 p1.right up
+1400 p1.lp down
+1404 p1.lp up
+1420 p2.lp down
+1424 p2.lp up
+# Double Lariat (LP+MP+HP)
+2100 p1.lp down
+2100 p1.mp down
+2100 p1.hp down
+2106 p1.lp up
+2106 p1.mp up
+2106 p1.hp up

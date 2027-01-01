@@ -1,0 +1,21 @@
+﻿Cambios de SF2HD sobre FightcadeFBNeo / SF2HD changes to FightcadeFBNeo
+
+ES
+fcadefbneo.exe es FinalBurn Neo (la version de Fightcade) modificado. Aqui esta el codigo de los cambios, como pide su licencia (..\license.txt).
+- Base: https://github.com/fightcadeorg/fightcade-fbneo, commit b986cb7f2a4910aeee9d3da00ed69474d3e1e3c4 (8 de julio de 2024).
+- archivos\  contiene completos los archivos cambiados y los nuevos (src\sf2hd), con la misma ruta que en el proyecto. Se copian encima de la base.
+- cambios.diff  es lo mismo en forma de diferencias, solo para leer (ignora los finales de linea).
+- Para compilar: Visual Studio 2019 (v142), Release x86, projectfiles\visualstudio-2015\fbneo_vs2015.sln, con el paquete Microsoft.DXSDK.D3DX de NuGet
+  y /p:ForceImportAfterCppTargets=sf2hd-build-overrides.props /p:Sf2hdD3dxRoot=<paquete>\build\native
+- En el ejecutable de este paquete solo se acortaron, despues de compilar, las rutas de la carpeta de compilacion que quedan como texto.
+
+EN
+fcadefbneo.exe is a modified FinalBurn Neo (the Fightcade version). This is the source code of the changes, as its licence requires (..\license.txt).
+- Base: https://github.com/fightcadeorg/fightcade-fbneo, commit b986cb7f2a4910aeee9d3da00ed69474d3e1e3c4 (July 8, 2024).
+- archivos\  holds the complete changed files and the new ones (src\sf2hd), with the same paths as in the project. Copy them over the base.
+- cambios.diff  is the same as a diff, for reading only (line endings ignored).
+- To build: Visual Studio 2019 (v142), Release x86, projectfiles\visualstudio-2015\fbneo_vs2015.sln, with the Microsoft.DXSDK.D3DX NuGet package
+  and /p:ForceImportAfterCppTargets=sf2hd-build-overrides.props /p:Sf2hdD3dxRoot=<package>\build\native
+- The only edit after compiling: the build folder paths left as text in the executable were shortened.
+
+FB Neo no se puede vender ni usar para pedir donaciones. / FB Neo may not be sold or used to ask for donations.

@@ -1,0 +1,20 @@
+# 場景腳本 S=1095
+1035 p1.coin down
+1039 p1.coin up
+1055 p2.coin down
+1059 p2.coin up
+1095 p1.start down
+1099 p1.start up
+1155 p2.start down
+1159 p2.start up
+1345 p1.lp down
+1349 p1.lp up
+1365 p2.lp down
+1369 p2.lp up
+# 波動拳
+2045 p1.down down
+2049 p1.right down
+2053 p1.down up
+2054 p1.hp down
+2058 p1.right up
+2058 p1.hp up

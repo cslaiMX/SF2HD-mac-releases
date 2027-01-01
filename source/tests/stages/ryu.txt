@@ -1,0 +1,27 @@
+# P1 Ryu, P2 Ken
+1090 p1.coin down
+1094 p1.coin up
+1110 p2.coin down
+1114 p2.coin up
+1150 p1.start down
+1154 p1.start up
+1210 p2.start down
+1214 p2.start up
+1400 p1.lp down
+1404 p1.lp up
+1420 p2.lp down
+1424 p2.lp up
+# Hadouken
+2100 p1.down down
+2104 p1.right down
+2108 p1.down up
+2109 p1.hp down
+2113 p1.right up
+2113 p1.hp up
+# Close in for a separate hit
+2160 p1.right down
+2160 p2.left down
+2220 p1.right up
+2220 p2.left up
+2222 p1.hp down
+2226 p1.hp up
